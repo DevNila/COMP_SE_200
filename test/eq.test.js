@@ -9,13 +9,15 @@ describe("eqTests", () => {
     it("'abc' eq 'abc'", () => {
         expect(eq('abc','abc')).to.equal(true)
     });
-    it("[5,6] should equal [5,6]", () => {
-        expect(eq([5,6],[5,6])).to.equal(true)
+    it("[5,6] shouldn't equal [5,6] as a different object", () => {  
+        //according to the documentation of eq, if we have two different objects that contain the same values they still should't be equal from 'eq'
+        expect(eq([5,6],[5,6])).to.equal(false)
     })
     it("same nested list [2,3,[4,5]]", () => {
-        expect(eq([2,3,[4,5]], [2,3,[4,5]])).to.equal(true)
+        //the same goes for nested objects: if it's not one but two objects, eq(obj1,obj2) should evaluate to false according to the functions' documentation
+        expect(eq([2,3,[4,5]], [2,3,[4,5]])).to.equal(false)
     });
-    it("some extra test", () => {
+    it("an object should equal itself", () => {
         const testlist = [2,3,[4,5]];
         expect(eq(testlist,testlist)).to.equal(true)
     })
@@ -26,9 +28,9 @@ describe("eqTests", () => {
         expect(eq('ab','abc')).to.equal(false)
     })
     it("0.0 should equal 0", () => {
-        expect(eq(0.0,0)).to.equal(true)  //should this be true or false?
+        expect(eq(0.0,0)).to.equal(true)
     });
-    it("3 shoulnd't equal '3'", () => {
+    it("3 (as int) shouldn't equal '3' (as string)", () => {
         expect(eq(3,'3')).to.equal(false)
     });
 
