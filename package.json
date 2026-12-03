@@ -11,6 +11,8 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
+  "license": "ISC",
+  "type": "module",
   "devDependencies": {
     "chai": "^6.2.2",
     "c8": "latest",
@@ -23,6 +25,9 @@
     "lines": 80,
     "functions": 80,
     "branches": 75,
-    "statements": 80
+    "statements": 80,
+    "include": [
+      "src/clamp.js"
+    ]
   }
 }
