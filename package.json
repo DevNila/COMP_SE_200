@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "mocha",
     "coverage": "c8 mocha"
@@ -10,13 +11,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "devDependencies": {
     "c8": "latest",
-    "mocha": "latest"
+    "chai": "^6.3.0",
+    "mocha": "latest",
+    "testdouble": "latest"
   },
-  "c8":{
-    "reporter": [ "text", "lcov" ],
+  "c8": {
+    "reporter": [
+      "text",
+      "lcov"
+    ],
     "all": true,
     "lines": 80,
     "functions": 80,
