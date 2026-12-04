@@ -10,17 +10,18 @@
   },
   "keywords": [],
   "author": "",
-  "license": "MIT",
   "license": "ISC",
-  "type": "module",
   "devDependencies": {
-    "chai": "^6.2.2",
     "c8": "latest",
+    "chai": "^6.3.0",
     "mocha": "latest",
     "testdouble": "latest"
   },
-  "c8":{
-    "reporter": [ "text", "lcov" ],
+  "c8": {
+    "reporter": [
+      "text",
+      "lcov"
+    ],
     "all": true,
     "lines": 80,
     "functions": 80,
