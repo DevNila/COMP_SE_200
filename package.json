@@ -28,7 +28,16 @@
     "branches": 75,
     "statements": 80,
     "include": [
-      "src/clamp.js"
+      "src/clamp.js",
+      "src/add.js",
+      "src/defaultto.js",
+      "src/difference.js",
+      "src/eq.js",
+      "src/get.js",
+      "src/map.js",
+      "src/reduce.js",
+      "src/toNumber.js",
+      "src/tostring.js"
     ]
   }
 }
