@@ -44,5 +44,14 @@ describe("getTests", () => {
             const d = {'a': 1, 'b': 2, 'c': ['f', 4, 5]}
             expect(get(d, 'c [2', 'someValue')).to.equal('someValue') //Here it could possibly also be desired to have an error thrown instead
         })
-    })  
+    }) 
+    describe("other malformed function calls", () => {
+        it("no object given", ()=>{
+            expect(get(null,0)).to.equal(undefined) //Here it could possibly also be desired to have an error thrown instead
+        })
+        it("no path given", () => {
+            expect(get({'a':1, 'b':2}, null)).to.equal(undefined)
+        })
+
+    }) 
 })

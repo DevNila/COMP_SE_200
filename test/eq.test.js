@@ -33,5 +33,9 @@ describe("eqTests", () => {
     it("3 (as int) shouldn't equal '3' (as string)", () => {
         expect(eq(3,'3')).to.equal(false)
     });
+      it("NaN should equal NaN", () => {
+        expect(eq(NaN,NaN)).to.equal(true)
+    })
+
 
 })
