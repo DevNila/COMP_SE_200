@@ -7,8 +7,8 @@ let isSymbolStub, SUT
 
 describe('toString tests', () => {
     beforeEach(async function(){
-        isSymbolStub = await td.replaceEsm('../src/issymbol.js')
-        SUT = await import('../src/tostring.js')
+        isSymbolStub = await td.replaceEsm('../src/isSymbol.js')
+        SUT = await import('../src/toString.js')
     })
     afterEach(async function(){
         td.reset()
