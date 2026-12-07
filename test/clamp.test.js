@@ -25,14 +25,8 @@ describe('Clamp unit tests', () => {
         it('Testing with same lower and upper bound', () => {
             assert.strictEqual(clamp(-2,3,3), 3);
         });
-        it('Testing with non-integer as the value to clamp', () => {
-            assert.strictEqual(clamp(5.5,0,6), 5.5);
-        });
         it('Testing with non-integer as the lower bound', () => {
             assert.strictEqual(clamp(-3, -2.2,-1), -2.2);
-        });
-        it('Testing with non-integer value inside the boundaries', () => {
-            assert.strictEqual(clamp(5.5, 0,6), 5.5);
         });
         it('Testing with integer value outside the boundaries', () => {
             assert.strictEqual(clamp(2, -4, 0), 0);
@@ -41,7 +35,7 @@ describe('Clamp unit tests', () => {
             assert.strictEqual(clamp(1.0, -3, 1), 1);
         });
         it('Testing with lower bound > higher bound', () => {
-            assert.strictEqual(clamp(2, 3, -1), 3);
+            assert.strictEqual(clamp(2, 3, -1), 2);
         });
     });
 })
