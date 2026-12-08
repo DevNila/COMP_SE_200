@@ -5,7 +5,7 @@ let isSymbolStub, SUT
 
 //function uses issymbol, so we have to stub it
 
-describe('toString tests', () => {
+describe('toString unit tests', () => {
     beforeEach(async function(){
         isSymbolStub = await td.replaceEsm('../src/isSymbol.js')
         SUT = await import('../src/toString.js')
