@@ -3,7 +3,7 @@ import * as td from "testdouble"
 
 let isSymbolStub, isObjectStub, SUT
 
-describe("toNumberTest", () => {
+describe("toNumber unit tests", () => {
 
     beforeEach(async function() {
         isSymbolStub = await td.replaceEsm("../src/isSymbol.js")

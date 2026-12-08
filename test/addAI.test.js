@@ -27,7 +27,7 @@ describe("add_AI", () => {
 
   });
 
-  describe("floating point numbers", () => {
+  describe("floating point numbers AI", () => {
 
     it("should add decimal numbers", () => {
       expect(add(1.5, 2.5)).to.equal(4);
@@ -39,7 +39,7 @@ describe("add_AI", () => {
 
   });
 
-  describe("undefined arguments", () => {
+  describe("undefined arguments AI", () => {
 
     it("should return 0 when both arguments are undefined", () => {
       expect(add()).to.equal(0);
@@ -55,7 +55,7 @@ describe("add_AI", () => {
 
   });
 
-  describe("string handling", () => {
+  describe("string handling AI", () => {
 
     it("should concatenate when both arguments are strings", () => {
       expect(add("2", "3")).to.equal("23");
@@ -71,7 +71,7 @@ describe("add_AI", () => {
 
   });
 
-  describe("special values", () => {
+  describe("special values AI", () => {
 
     it("should handle Infinity", () => {
       expect(add(Infinity, 1)).to.equal(Infinity);

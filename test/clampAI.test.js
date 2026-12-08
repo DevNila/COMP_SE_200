@@ -3,7 +3,7 @@ import clamp from '../src/clamp.js';
 
 //AI generated tests according to the test plan
 
-describe('Clamp unit tests', () => {
+describe('Clamp unit tests AI', () => {
   describe('Invalid arguments and argument count (TypeError)', () => {
     it('throws TypeError when first argument is non-numeric/non-integer', () => {
       assert.throws(() => clamp('a', 3, 3), TypeError);
@@ -26,7 +26,7 @@ describe('Clamp unit tests', () => {
     });
   });
 
-  describe('Equivalence classes and boundary values', () => {
+  describe('Equivalence classes and boundary values AI', () => {
     it('handles lower bound greater than upper bound: (2, 3, -1)', () => {
       // Note: JavaScript does not have a built-in ValueError unless custom-defined;
       // update to assert.strictEqual(clamp(2, 3, -1), 3) if not throwing an error.

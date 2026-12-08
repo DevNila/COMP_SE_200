@@ -8,7 +8,7 @@ describe('DefaultTo unit tests', () => {
         assert.strictEqual(defaultto(NaN, 21), 21);
         assert.strictEqual(defaultto(x, 21), 21);
     });
-    describe('testing with different values', () => {
+    describe('testing with different values (integer, float and negative number', () => {
         it('Testing with integer 2 should return 2', () => {
             assert.strictEqual(defaultto(2, 21), 2);
         });

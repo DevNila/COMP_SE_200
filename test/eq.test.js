@@ -2,11 +2,11 @@ import {expect} from "chai"
 import eq from "../src/eq.js"
 
 
-describe("eqTests", () => {
-    it("3 eq 3", () => {
+describe("eq unit tests", () => {
+    it("3 should equual 3", () => {
         expect(eq(3,3)).to.equal(true)
     });
-    it("'abc' eq 'abc'", () => {
+    it("'abc' should equal 'abc'", () => {
         expect(eq('abc','abc')).to.equal(true)
     });
     it("[5,6] shouldn't equal [5,6] as a different object", () => {  

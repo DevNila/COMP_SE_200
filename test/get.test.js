@@ -1,7 +1,7 @@
 import {expect} from "chai"
 import get from "../src/get.js"
 
-describe("getTests", () => {
+describe("get unit tests", () => {
     describe("successfulPaths", () => {
         it("ListPosition", () => {
             const l = [2,3,4,5];
